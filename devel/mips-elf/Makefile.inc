@@ -1,4 +1,4 @@
-CONFIG=		mips-elf
+CONFIG?=	mips-elf
 PKGNAME?=	${CONFIG}-${DISTNAME}
 FULLPKGNAME?=	${PKGNAME}
 CATEGORIES+=	devel
